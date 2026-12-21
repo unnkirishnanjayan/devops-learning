@@ -1,2 +1,1 @@
-my devops learning
-learning git and github
+Docker and CI/CD learning next
